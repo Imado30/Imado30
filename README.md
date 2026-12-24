@@ -2,11 +2,11 @@
 
 # Imad Azizi
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1600&color=0EA5E9&center=true&vCenter=true&width=600&lines=M.Sc.+Computer+Science+%40+University+of+Bonn;Software+Engineer+%40+adesso+SE;Building+Jarvis%2C+my+own+AI+agent;2nd+place+at+the+FES+Hackathon+Frankfurt;Open+to+internships+from+October+2027" alt="M.Sc. Computer Science @ University of Bonn. Software Engineer @ adesso SE. I like Hackathons. Building Jarvis, my own AI agent. 2nd place at the FES Hackathon Frankfurt. Open to internships from October 2027." />
+<img src="assets/typing.svg" width="600" alt="M.Sc. Computer Science @ University of Bonn. Software Engineer @ adesso SE. Building Mado, my own AI assistant. 2nd place at the FES Hackathon Frankfurt. Open to internships from October 2027.">
 
-[![Portfolio](https://img.shields.io/badge/portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=0EA5E9)](https://portfolio-imad-azizi.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/linkedin-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzBFQTVFOSIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNOSAyLjVoNkEyIDIgMCAwIDEgMTcgNC41VjZoM2EyIDIgMCAwIDEgMiAydjRIMlY4YTIgMiAwIDAgMSAyLTJoM1Y0LjVhMiAyIDAgMCAxIDItMnptMCAyVjZoNlY0LjV6TTIgMTMuNWg4LjV2MWExLjUgMS41IDAgMCAwIDMgMHYtMUgyMlYxOWEyIDIgMCAwIDEtMiAySDRhMiAyIDAgMCAxLTItMnoiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/imad-azizi-493279310/)
-[![Email](https://img.shields.io/badge/email-0d1117?style=for-the-badge&logo=protonmail&logoColor=0EA5E9)](mailto:imad.azizi@proton.me)
+<a href="https://portfolio-imad-azizi.vercel.app/"><img src="assets/portfolio.svg" height="32" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/imad-azizi-493279310/"><img src="assets/linkedin.svg" height="32" alt="LinkedIn"></a>
+<a href="mailto:imad.azizi@proton.me"><img src="assets/email.svg" height="32" alt="Email"></a>
 
 </div>
 
@@ -25,26 +25,83 @@ I’m Imad, a full-stack developer, AI engineer, and AI enthusiast. I'm passiona
 <br>
 
 ```pycon
+>>> imad.portfolio.open()
+```
+
+<a href="https://portfolio-imad-azizi.vercel.app/"><img src="assets/room.webp" width="100%" alt="My portfolio, an office on a space station with the Earth outside the window. Click to step in."></a>
+
+It's a room on a space station. Click anything in it, watch the films, beat the arcade machine.
+
+<br>
+
+```pycon
 >>> imad.stack
 ```
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,java,swift,cpp,kotlin,ts,js,html,css" alt="Python, Java, Swift, C++, Kotlin, TypeScript, JavaScript, HTML, CSS" />
+<p>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/python.svg" width="84" height="88" alt="Python"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/java.svg" width="84" height="88" alt="Java"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/kotlin.svg" width="84" height="88" alt="Kotlin"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/swift.svg" width="84" height="88" alt="Swift"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/cpp.svg" width="84" height="88" alt="C++"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/typescript.svg" width="84" height="88" alt="TypeScript"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/javascript.svg" width="84" height="88" alt="JavaScript"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/html.svg" width="84" height="88" alt="HTML"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/css.svg" width="84" height="88" alt="CSS"></a>
+</p>
 
 **Frameworks**
 
-<img src="https://skillicons.dev/icons?i=spring,hibernate,react,angular,django,flask" alt="Spring Boot, Hibernate, React Native, Angular, Django, Flask" /> <img src="https://go-skill-icons.vercel.app/api/icons?i=expo,junit&theme=dark" alt="Expo, JUnit" />
+<p>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/spring-boot.svg" width="84" height="88" alt="Spring Boot"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/hibernate.svg" width="84" height="88" alt="Hibernate"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/swiftui.svg" width="84" height="88" alt="SwiftUI"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/react-native.svg" width="84" height="88" alt="React Native"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/expo.svg" width="84" height="88" alt="Expo"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/angular.svg" width="84" height="88" alt="Angular"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/django.svg" width="84" height="88" alt="Django"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/flask.svg" width="84" height="88" alt="Flask"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/junit.svg" width="84" height="88" alt="JUnit"></a>
+</p>
 
 **AI and Data**
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=pytorch,huggingface,sklearn,pandas,numpy,jupyter,wandb,claude,ollama&theme=dark" alt="PyTorch, Hugging Face, scikit-learn, pandas, NumPy, Jupyter, Weights and Biases, Claude Code, Ollama" />
+<p>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/pytorch.svg" width="84" height="88" alt="PyTorch"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/hugging-face.svg" width="84" height="88" alt="Hugging Face"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/scikit-learn.svg" width="84" height="88" alt="scikit-learn"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/pandas.svg" width="84" height="88" alt="pandas"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/numpy.svg" width="84" height="88" alt="NumPy"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/jupyter.svg" width="84" height="88" alt="Jupyter"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/wandb.svg" width="84" height="88" alt="Weights &amp; Biases"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/claude-code.svg" width="84" height="88" alt="Claude Code"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/ollama.svg" width="84" height="88" alt="Ollama"></a>
+</p>
 
 **Tools and Platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,bash,docker,maven,postgres,sqlite,azure,postman,idea,vercel" alt="Git, GitHub, Bash, Docker, Maven, PostgreSQL, SQLite, Azure, Postman, IntelliJ, Vercel" /> <img src="https://go-skill-icons.vercel.app/api/icons?i=xcode,jira,bitbucket,sonarqube,gitlab&theme=dark" alt="Xcode, Jira, Bitbucket, SonarQube, GitLab" />
-
-<sub>Also experienced with CI/CD pipelines and HPC clusters (Slurm)</sub>
+<p>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/git.svg" width="84" height="88" alt="Git"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/github.svg" width="84" height="88" alt="GitHub"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/gitlab.svg" width="84" height="88" alt="GitLab"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/bitbucket.svg" width="84" height="88" alt="Bitbucket"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/ci-cd.svg" width="84" height="88" alt="CI/CD"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/docker.svg" width="84" height="88" alt="Docker"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/bash.svg" width="84" height="88" alt="Bash"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/slurm.svg" width="84" height="88" alt="Slurm"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/postgresql.svg" width="84" height="88" alt="PostgreSQL"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/sqlite.svg" width="84" height="88" alt="SQLite"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/azure.svg" width="84" height="88" alt="Azure"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/vercel.svg" width="84" height="88" alt="Vercel"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/maven.svg" width="84" height="88" alt="Maven"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/postman.svg" width="84" height="88" alt="Postman"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/intellij.svg" width="84" height="88" alt="IntelliJ IDEA"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/xcode.svg" width="84" height="88" alt="Xcode"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/jira.svg" width="84" height="88" alt="Jira"></a>
+<a href="https://portfolio-imad-azizi.vercel.app/#skills"><img src="assets/stack/sonarqube.svg" width="84" height="88" alt="SonarQube"></a>
+</p>
 
 <br>
 
@@ -52,17 +109,21 @@ I’m Imad, a full-stack developer, AI engineer, and AI enthusiast. I'm passiona
 >>> imad.projects()
 ```
 
-| Project | Details | Stack |
-|---|---|---|
-| **Jarvis**<br><sub>since Apr 2026</sub> | My personal AI agent on Claude Code that runs my week. **14 custom skills**, MCP tools for mail, calendar and notes, a local search index over my notes and on-device speech input with Whisper. A privacy router keeps private data on local models, and a safety hook blocks anything irreversible like sending or deleting until I approve. Covered by **300+ unit tests** | `Python` `MCP` `Ollama` |
-| [**Pre-Pre-Training of LLMs**](https://huggingface.co/Imado30/fineweb-edu-pattern-runs)<br><sub>Apr - Sep 2026</sub> | Tested a claim from recent papers that warming up language models on rule-generated data (bracket languages, cellular automata) helps them learn real text. **90+ training runs** of 670M-parameter models on up to 8 GPUs, **3,800 GPU hours**, 5 benchmarks. The best pattern reached baseline quality **1.43× faster**, but no complexity measure predicted it, and tuning the learning rate was worth **6× as much** | `PyTorch` `FSDP` `Slurm` |
-| [**GeMainsam**](https://github.com/Imado30/FES-Hackathon-2026)<br><sub>Sep 2026</sub> | **2nd place at the FES Hackathon Frankfurt**, built in **24 hours** with a team of six. One app for Frankfurt's waste, transit and food-sharing offers. I built frontend and backend, the live map with routing, NFC and QR check-ins and an AI layer that recognises groceries from a photo of a shelf | `React Native` `Expo` `TypeScript` |
-| **Staffing Automation**<br><sub>at adesso SE</sub> | Spring Boot service that reads free-text staffing e-mails with Azure OpenAI and turns them into structured Jira tickets. Handling time per request dropped from **30 minutes to under 1 minute** | `Java` `Spring Boot` `Azure OpenAI` |
-| **Ankle Mobility App**<br><sub>Apr - Aug 2026</sub> | Measures ankle mobility for haemophilia check-ups fully on the iPhone, so no video ever leaves the device. Compared **4 pose estimation models** and deployed RTMPose on ONNX Runtime next to a custom marker detector. The marker-based method reached a **2.63° mean error** against a clinician's goniometer (r = 0.987) | `Swift` `SwiftUI` `ONNX Runtime` |
-| **Speech for Cognitive Tests**<br><sub>Apr - Sep 2025</sub> | **B.Sc. thesis, graded 1.0.** Offline iPad module that transcribes speech with Whisper.cpp and scores a verbal fluency test used to screen for neurodegenerative disease. Transcribing audio chunks asynchronously cut the wait after recording by **80.5%** (4.88 s to 0.95 s), with an **11.36%** word error rate and a usability score of **90.87** | `Swift` `Whisper.cpp` |
-| [**CLARITY**](https://github.com/Imado30/CLARITY)<br><sub>Oct 2025 - Mar 2026</sub> | Detects when politicians dodge a question in U.S. presidential interviews. Fine-tuned XLNet with a mean-pooling head on **3,448** labelled answers and raised macro F1 from 0.546 (prior XLNet pipeline) to **0.658** | `PyTorch` `Transformers` |
+- `ongoing` [**AI at adesso**](https://portfolio-imad-azizi.vercel.app/#experience) turns messy staffing emails into finished tickets, in under a minute instead of 30.
+- `ongoing` [**Mado**](https://portfolio-imad-azizi.vercel.app/#mado) is my own AI assistant. He lives on my Mac and works while I'm still talking.
+- `Sep 2026` [**GeMainsam**](https://github.com/Imado30/FES-Hackathon-2026) puts everything green in Frankfurt into one app. 24 hours, six people, 2nd place.
+- `Sep 2026` [**Pre-pre-training**](https://huggingface.co/Imado30/fineweb-edu-pattern-runs) asks if made-up patterns help an AI learn. 3,800 GPU hours later, a little.
+- `Aug 2026` [**Ankle angles**](https://portfolio-imad-azizi.vercel.app/#ankle) measures how far a joint bends with an iPhone, 2.6° off on average.
+- `Mar 2026` [**CLARITY**](https://github.com/Imado30/CLARITY) catches politicians who dodge the question.
+- `Sep 2025` [**MindTrack**](https://portfolio-imad-azizi.vercel.app/#mindtrack) listens to a word test and scores it on an iPad. My bachelor's thesis, grade 1.0.
+
+The long version, with a film for most of them, is [in the portfolio](https://portfolio-imad-azizi.vercel.app/#projects).
 
 <br>
+
+```pycon
+>>> import snake
+```
 
 <div align="center">
 
